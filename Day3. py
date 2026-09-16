@@ -1,0 +1,4 @@
+import Calendar 
+year=int(input("Enter year:"))
+month=int(input("Enter month:"))
+print("/n", Calendar.month(year,month))
